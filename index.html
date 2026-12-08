@@ -6,17 +6,26 @@
 
     <!-- Meta -->
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description"
         content="Chirag Ramchandanee - Software Engineer. Passionate about building elegant, impactful software.">
     <meta name="author" content="Chirag Ramchandanee">
     <meta name="keywords"
         content="chirag, ramchandanee, ramchandani, chirag ramchandanee, software engineer, chirag ramchandanee gandhinagar" />
+    <link rel="canonical" href="https://rchirag.vercel.app/" />
 
     <!-- Open Graph -->
     <meta property="og:title" content="Chirag Ramchandanee - Software Engineer" />
     <meta property="og:description" content="Passionate about building elegant, impactful software." />
     <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://rchirag.vercel.app/" />
+    <meta property="og:image" content="https://rchirag.vercel.app/images/chirag.jpeg" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Chirag Ramchandanee - Software Engineer" />
+    <meta name="twitter:description" content="Passionate about building elegant, impactful software." />
+    <meta name="twitter:image" content="https://rchirag.vercel.app/images/chirag.jpeg" />
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -44,6 +53,24 @@
         gtag('js', new Date());
         gtag('config', 'G-8M4XF3KGFR');
     </script>
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "Person",
+            "name": "Chirag Ramchandanee",
+            "jobTitle": "Software Engineer",
+            "url": "https://rchirag.vercel.app/",
+            "image": "https://rchirag.vercel.app/images/chirag.jpeg",
+            "sameAs": [
+                "https://github.com/rchirag101",
+                "https://in.linkedin.com/in/chirag-ramchandanee-aa3833129",
+                "https://www.instagram.com/chirag.101",
+                "https://www.youtube.com/channel/UChwRlGqZ3gri0ysVzcjPygA"
+            ]
+        }
+    </script>
 </head>
 
 <body>
@@ -55,7 +82,7 @@
     <div class="particles" id="particles"></div>
 
     <!-- Main card -->
-    <div id="wrapper">
+    <main id="wrapper">
         <div id="card">
 
             <!-- Avatar -->
@@ -68,7 +95,7 @@
             <h1>Chirag Ramchandanee</h1>
 
             <!-- Role with typewriter cursor -->
-            <p class="role"><span id="typed-text"></span><span class="cursor"></span></p>
+            <p class="role"><span id="typed-text">Software Engineer</span><span class="cursor"></span></p>
 
             <div class="divider"></div>
 
@@ -96,7 +123,7 @@
                 </a>
             </nav>
         </div>
-    </div>
+    </main>
 
     <script src="js/main.js"></script>
 </body>
